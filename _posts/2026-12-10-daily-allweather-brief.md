@@ -3,6 +3,7 @@ layout: post
 title: "매달 투자해도 손실은 날까?"
 date: 2026-12-10 18:53:46 +0900
 categories: [daily-brief]
+author: "Viki · 올웨더경제 편집부"
 tags: [적립식투자, 현금흐름, 위험관리]
 description: "적립식 투자는 매수 시점을 나누는 방법이지 원금을 지키는 장치는 아닙니다. 같은 금액을 넣어 평균매입단가가 내려가도 손실이 남는 이유를 가정 계산으로 설명합니다. 월급에서 새로 투자하는 돈과 이미 가진 목돈을 구분하고, 거래 비용·생활비·자산 쏠림을 확인할 순서를 정리했습니다."
 image: /assets/images/thumbnails/2026-12-10-workshop-regular-investing-v1.png
