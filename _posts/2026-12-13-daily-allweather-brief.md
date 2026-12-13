@@ -10,6 +10,10 @@ image: /assets/images/thumbnails/2026-12-13-distribution-grocery-v1.png
 image_alt: "겨울 동네 채소가게에서 장바구니를 든 여성이 작은 공책을 확인하는 장면"
 ---
 
+<style>
+.post p, .post li { word-break: keep-all; overflow-wrap: break-word; }
+</style>
+
 ## 3줄 요약
 
 - 분배금은 받은 현금입니다. 투자 전체의 손익을 알려면 남아 있는 자산의 평가금액도 함께 봐야 합니다.
