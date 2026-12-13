@@ -11,7 +11,8 @@ image_alt: "겨울 동네 채소가게에서 장바구니를 든 여성이 작�
 ---
 
 <style>
-.post p, .post li { word-break: keep-all; overflow-wrap: break-word; }
+.post p, .post li, .post h2, .post h3 { word-break: keep-all; overflow-wrap: break-word; }
+.post table { display: table; width: 100%; }
 </style>
 
 ## 3줄 요약
