@@ -14,6 +14,7 @@ image_alt: "겨울 저녁 빵집에서 서류철을 살펴보는 여성의 AI �
 .post h1,.post h2,.post h3,.post p,.post li {word-break:keep-all;overflow-wrap:break-word}
 .post table {display:table;width:100%;table-layout:fixed}
 .post th,.post td {word-break:keep-all;overflow-wrap:break-word}
+.post table th,.post table td {white-space:normal!important;min-width:0!important}
 </style>
 
 ## 3줄 요약
